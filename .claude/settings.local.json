@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem *)",
+      "Bash(mvn compile *)",
+      "PowerShell(java *)",
+      "PowerShell(Join-Path *)",
+      "PowerShell(mvn compile *)"
+    ]
+  }
+}

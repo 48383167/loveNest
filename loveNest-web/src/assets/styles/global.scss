@@ -1,0 +1,115 @@
+// ===== Love Nest Global Styles =====
+
+$primary: #FF6B9D;
+$primary-light: #FF8FB3;
+$primary-dark: #E8558A;
+$love: #FF4757;
+$sweet: #FFA502;
+$miss: #74B9FF;
+$happy: #2ED573;
+$bg: #FFF5F7;
+$bg-light: #FFFAFB;
+$text: #2C3E50;
+$text-light: #7F8C8D;
+$border: #FEE0E6;
+
+body {
+  background: $bg;
+  color: $text;
+  -webkit-font-smoothing: antialiased;
+}
+
+// ===== Scrollbar =====
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: $bg-light;
+}
+::-webkit-scrollbar-thumb {
+  background: #FDCB6E;
+  border-radius: 3px;
+}
+
+// ===== Element UI Overrides =====
+.el-button--primary {
+  background: $primary;
+  border-color: $primary;
+  &:hover, &:focus {
+    background: $primary-light;
+    border-color: $primary-light;
+  }
+}
+
+.el-menu {
+  border-right: none !important;
+}
+
+.el-card {
+  border-radius: 16px !important;
+  border: 1px solid $border !important;
+  box-shadow: 0 4px 20px rgba(255, 107, 157, 0.08) !important;
+}
+
+.el-dialog {
+  border-radius: 20px !important;
+  .el-dialog__header {
+    border-bottom: 1px solid $border;
+    padding: 20px 24px;
+  }
+}
+
+.el-tag {
+  border-radius: 20px;
+  border: none;
+}
+
+// ===== Page Transitions =====
+.page-fade-enter-active,
+.page-fade-leave-active {
+  transition: opacity 0.3s, transform 0.3s;
+}
+.page-fade-enter {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.page-fade-leave-to {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+// ===== Heart Animation =====
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.15); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.1); }
+  60% { transform: scale(1); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 0; transform: scale(0); }
+  50% { opacity: 1; transform: scale(1); }
+}
+
+.heart-beat {
+  animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+.float-anim {
+  animation: float 3s ease-in-out infinite;
+}
+
+// ===== Text Gradients =====
+.text-gradient-love {
+  background: linear-gradient(135deg, #FF6B9D, #FF4757);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
